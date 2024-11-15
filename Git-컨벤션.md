@@ -7,7 +7,7 @@
 |hotfix|급한 이슈 발생 시 main에서의 긴급 작업을 위한 브랜치||
 
 ### 작업 예시
-Projects에 기능 별 작업 정리 -> 작업을 이슈로 변환 -> `feature/#이슈번호` 브랜치를 develop 브랜치에서 생성 -> Pull Request 요청
+Projects에 기능 별 작업 정리 -> 작업을 이슈로 변환 -> `feature/#이슈번호-브랜치명` 브랜치를 develop 브랜치에서 생성 후 작업 -> Pull Request 생성-> Squash & Merge
 
 ## 커밋 메시지 컨벤션
 |커밋 헤더|설명|예시|
